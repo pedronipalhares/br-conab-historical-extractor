@@ -1,0 +1,23 @@
+{
+  "name": "Brazil · Conab historical",
+  "hosts": [
+    "portaldeinformacoes.conab.gov.br",
+    "www.gov.br"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_conab_historical",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_CONAB_HISTORICAL.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
